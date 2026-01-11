@@ -1,0 +1,5 @@
+C:/Users/sawan/OneDrive/Desktop/Project 1/hypergyro/build/CMakeFiles/hypergyro.dir
+C:/Users/sawan/OneDrive/Desktop/Project 1/hypergyro/build/CMakeFiles/hypergyro_python.dir
+C:/Users/sawan/OneDrive/Desktop/Project 1/hypergyro/build/CMakeFiles/test_hypergyro.dir
+C:/Users/sawan/OneDrive/Desktop/Project 1/hypergyro/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/sawan/OneDrive/Desktop/Project 1/hypergyro/build/CMakeFiles/ZERO_CHECK.dir

@@ -1,0 +1,10 @@
+^C:\USERS\SAWAN\ONEDRIVE\DESKTOP\PROJECT 1\HYPERGYRO\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/sawan/OneDrive/Desktop/Project 1/hypergyro" "-BC:/Users/sawan/OneDrive/Desktop/Project 1/hypergyro/build" --check-stamp-file "C:/Users/sawan/OneDrive/Desktop/Project 1/hypergyro/build/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

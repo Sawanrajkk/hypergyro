@@ -1,0 +1,10 @@
+^C:\USERS\SAWAN\ONEDRIVE\DESKTOP\PROJECT 1\HYPERGYRO\BUILD\CMAKEFILES\98AF274958328BA71BB12690605E92AD\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/sawan/OneDrive/Desktop/Project 1/hypergyro" "-BC:/Users/sawan/OneDrive/Desktop/Project 1/hypergyro/build" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "C:/Users/sawan/OneDrive/Desktop/Project 1/hypergyro/build/hypergyro.slnx"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
